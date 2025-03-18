@@ -98,7 +98,7 @@ The Python tests are executed from PowerShell. Inside the `\CONFETTY\Evaluation 
 10. **Execute All Tests Together:**
 
     Run the following command to execute all tests sequentially.  
-    **Note:** This process will take approximately **3 hours**.
+    **Note:** This process will take approximately **3 hours** (i7-13700h, 32 GB RAM).
 
     ```bash
     python test_Auto.py; python test_Auto.py -t1; python test_Auto.py -t2; python test_Auto.py -t3; python test_Auto.py -t4; python test_Auto.py -t5; python test_Auto.py -t6; python test_Auto.py -t7; python test_Auto.py -t8
