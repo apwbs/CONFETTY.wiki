@@ -38,13 +38,13 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
 
 2. Extract the ZIP into a folder.
 
-**Note:**  This is required to connect your IDE with Tomcat and run the project on the Tomcat web server.
+>**Note:**  This is required to connect your IDE with Tomcat and run the project on the Tomcat web server.
 
 ---
 
 ## 4. IntelliJ IDEA
 
-   **Note:** In this setup, IntelliJ IDEA was used to start the web server, but you are welcome to use any IDE of your choice.
+   >**Note:** In this setup, IntelliJ IDEA was used to start the web server, but you are welcome to use any IDE of your choice.
 
    1. Download IntelliJ IDEA:
 
@@ -131,7 +131,7 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
 
 4. Click `Start` in the top-right corner of Ganache.
 
-**Info**:  The first generated address is the default `ChorChain` and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Authorities**.
+>**Info**:  The first generated address is the default `ChorChain` and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Authorities**.
 
 ---
 
