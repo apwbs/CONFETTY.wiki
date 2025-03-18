@@ -1,4 +1,4 @@
-# CONFETTY Setup Guide
+# CONFETTY Local Setup Guide
 
 ## 1. GitHub Repository
 
