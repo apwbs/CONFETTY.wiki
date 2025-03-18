@@ -129,9 +129,9 @@ In this guide, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
      Select the Ganache_Temp_Logs folder inside the \CONFETTY\Evaluation Tool directory
      ```
 
-**Info**:  The first generated address is the default `ChorChain` and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Authorities**.
-
 4. Click `Start` in the top-right corner of Ganache.
+
+**Info**:  The first generated address is the default `ChorChain` and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Authorities**.
 
 ---
 
@@ -143,8 +143,7 @@ In this guide, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
    https://www.python.org/downloads/
    ```
 
-2. Install Python.
-3. During the installation, make sure to check the box:
+2. During the installation, make sure to check the box:
    ```
    Add python.exe to PATH
    ```
