@@ -21,9 +21,8 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
    ```
    https://www.mongodb.com/try/download/community
    ```
-
-2. Install MongoDB.
-3. During the installation, make sure to also install **MongoDB Compass**.
+   > **Note:** During the installation, make sure to also install **MongoDB Compass**.
+2. Install MongoDB. 
 4. Open **MongoDB Compass** and create a new connection named `ChorChain`.
 
 ---
