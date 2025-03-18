@@ -155,14 +155,13 @@ In this Wiki, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
 
 ## 8. Node.js
 
-1. Download Node.js:
+1. Download the `.msi` Node.js installer :
 
    ```
    https://nodejs.org/en/download
    ```
 
-2. Download the `.msi` installer.
-3. Install Node.js.
+2. Install Node.js.
 
 ---
 
