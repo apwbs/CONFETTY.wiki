@@ -124,9 +124,9 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
      35700000
      ```
    - **Output logs to file (ADVANCED):**
-     ```
-     Select the Ganache_Temp_Logs folder inside the \CONFETTY\Evaluation Tool directory
-     ```
+     
+     Select the `Ganache_Temp_Logs` folder inside the `\CONFETTY\Evaluation Tool` directory.
+     
 
 4. Click `Start` in the top-right corner of Ganache.
 
@@ -191,10 +191,10 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
       docker pull apwbs/martsia:martsia_ethereum
       ```
 
-   3. Deploy the smart contracts (Replace `/mnt/c/Users/X/Desktop/CONFETTY-main/` with the absolute path to your CONFETTY folder):
+   3. Deploy the smart contracts (Replace `$path` with the absolute path to your CONFETTY folder):
       ```
       docker run -it --name martsia_ethereum_container --network host \
-      -v /mnt/c/Users/X/Desktop/CONFETTY-main/Confidentiality\ Manager:/MARTSIA-KoB-API \
+      -v $path/CONFETTY-main/Confidentiality\ Manager:/MARTSIA-KoB-API \
       006be17f8d0c \
       bash -c "cd /MARTSIA-KoB-API/sh_files && \
       sh deployment.sh; exec bash"
