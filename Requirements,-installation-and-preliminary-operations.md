@@ -1,5 +1,3 @@
-# CONFETTY Local Setup Guide
-
 In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
 
 ## 1. GitHub Repository
