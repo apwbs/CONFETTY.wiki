@@ -1,15 +1,8 @@
 # CONFETTY Evaluation Tool
 
-This Wiki page contains the steps to test CONFETTY locally. All tests have been executed on **Windows 11** using **Ubuntu in WSL2**.
+This Wiki page contains the steps to test CONFETTY locally. All tests were executed on **Windows 11** using **Ubuntu** in WSL2.
 
-## Table of Contents
-- [Overview](#overview)
-- [Prerequisites](#prerequisites)
-- [Initial Setup and Reset](#initial-setup-and-reset)
-- [Ganache Workspace Setup](#ganache-workspace-setup)
-- [IPFS and Smart Contracts Deployment](#ipfs-and-smart-contracts-deployment)
-- [Python Tests](#python-tests)
-- [Troubleshooting](#troubleshooting)
+Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/apwbs/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
 
 ## Overview
 
@@ -18,49 +11,9 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 - **Synthesis tests** including parallel split, parallel split & join, exclusive split, and exclusive split & join.
 - A test with three state-of-the-art processes.
 
-## Prerequisites
+## 1. Start IPFS
 
-- **Operating System:** Windows 11 with Ubuntu (WSL2)
-- **Software & Tools:**
-  - MongoDBCompass (for managing databases)
-  - Ganache (for Ethereum simulation)
-  - Docker
-  - Python (executed via PowerShell)
-  - Docker Image: `006be17f8d0c` (used for the MARTSIA container)
-
-## Initial Setup and Reset
-
-1. **Database Cleanup:**  
-   Connect to MongoDBCompass and create a ChorChain database. If it exists, drop all the ChorChain databases.  
-   **Note:** The `admin` database cannot be deleted.
-
-2. **Start the Server:**  
-   Launch the server instance.
-
-3. **User Authentication:**  
-   Sign up and log in to the website.
-
-## Ganache Workspace Setup
-
-1. **Create a New Workspace:**  
-   Configure Ganache with the following options:
-   - **Hostname (SERVER):** `0.0.0.0`
-   - **Total accounts to generate (ACCOUNT & KEYS):** `20`
-   - **Seed (ACCOUNTS & KEYS):** `control pulse code indoor off imitate uncover lesson fragile isolate fault blast`
-   - **Gas limit (CHAIN):** `35700000`
-   - **Output logs to file (ADVANCED):** Select the `Ganache_Temp_Logs` folder inside the `\CONFETTY\Evaluation Tool` directory.
-
-   **Info:**  
-   - The **first** generated address is the default (ChorChain) and serves as the Attribute Certifier.
-   - The **second**, **third**, **fourth**, and **fifth** addresses are used as Authorities.
-
-## IPFS and Smart Contracts Deployment
-
-Open **two Ubuntu WSL2 consoles** to execute the following steps:
-
-### 1. Start IPFS
-
-In the first console, run the following command.  
+Open **a Ubuntu WSL2 console** and run the following command.  
 **Note:** Update the `/mnt` path with the absolute path to your CONFETTY folder.
 
 ```bash
@@ -75,14 +28,6 @@ sh db_and_IPFS.sh; exec bash"
 ```
 
 > **Important:** Leave this console open and idle; do not close it.
-
-### 2. Deploy the Smart Contracts
-
-In the second console, execute:
-
-```bash
-docker exec -it martsia_ethereum_container bash -c "cd /MARTSIA-KoB-API/sh_files && sh deployment.sh; exec bash"
-```
 
 ## Python Tests
 
