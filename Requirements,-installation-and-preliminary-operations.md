@@ -100,7 +100,7 @@ In this guide, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
 
 ## 6. Ganache GUI
 
-   1. Download Ganache GUI:
+1. Download Ganache GUI:
 
    ```
    https://archive.trufflesuite.com/ganache/
