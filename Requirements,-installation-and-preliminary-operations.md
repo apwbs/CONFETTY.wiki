@@ -211,7 +211,7 @@ Once you complete all the steps above, the CONFETTY environment should be set up
 - MetaMask is ready for interaction with the system.
 - MARTSIA smart contracts are deployed in Docker via WSL2.
 
-## Need Help? Reach Out!
+## Need Help?
 
 Feel free to contact michelekryston@gmail.com if you encounter any problems!
 
