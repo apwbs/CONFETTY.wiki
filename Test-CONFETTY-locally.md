@@ -12,13 +12,13 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 ## 1. Start IPFS
 
 Open **a Ubuntu WSL2 console** and run the following command.  
-> **Important:** Update the `/mnt` path with the absolute path to your CONFETTY folder. Leave this console open and idle; do not close it. 
+> **Important:** Update the `$path` path with the absolute path to your CONFETTY folder. Leave this console open and idle; do not close it. 
 
 ```bash
 sudo chmod 666 /var/run/docker.sock && \
 docker ps -aq | xargs docker rm -f && \
 docker run -it --name martsia_ethereum_container --network host -v \
-/mnt/c/Users/X/Desktop/CONFETTY-main/Confidentiality\ Manager:/MARTSIA-KoB-API 006be17f8d0c \
+$path/Confidentiality\ Manager:/MARTSIA-KoB-API 006be17f8d0c \
 bash -c "python3 -m pip install flask && \
 python3 -m pip install Flask_cors && \
 cd /MARTSIA-KoB-API/sh_files && \
@@ -109,7 +109,7 @@ The Python tests are executed from PowerShell. Inside the `\CONFETTY\Evaluation 
 ## Troubleshooting
 
 - **Ganache Performance Issues:**  
-  If you experience performance degradation in Ganache, ensure that logs are being directed to the specified file (`Ganache_Temp_Logs`).
+  If you experience performance degradation in Ganache, ensure that logs are being directed to the specified file (`Ganache_Temp_Logs`, [**Requirements, Installation, and Preliminary Operations section**](https://github.com/apwbs/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations)).
 
 - **Docker Container Issues:**  
   Verify that the volume mapping for the CONFETTY folder is correct in the Docker command.
