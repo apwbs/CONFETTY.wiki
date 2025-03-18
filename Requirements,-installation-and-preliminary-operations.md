@@ -88,15 +88,13 @@ In this guide, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
 
 ## 5. MetaMask
 
-1. Install MetaMask extension:
+1. Install the MetaMask browser extension:
 
    ```
    https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
    ```
-
-2. Install the MetaMask browser extension.
-3. Create a new wallet.
-4. In the web server tab (`http://localhost:8081/ChorChain/#!#signup`), register and log in using your first MetaMask address.
+2. Create a new wallet.
+3. In the web server tab (`http://localhost:8081/ChorChain/#!#signup`), register and log in using your first MetaMask address.
 
 ---
 
