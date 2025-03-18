@@ -14,7 +14,7 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 ## 1. Start IPFS
 
 Open **a Ubuntu WSL2 console** and run the following command.  
-**Note:** Update the `/mnt` path with the absolute path to your CONFETTY folder.
+> **Important:** Update the `/mnt` path with the absolute path to your CONFETTY folder. Leave this console open and idle; do not close it. 
 
 ```bash
 sudo chmod 666 /var/run/docker.sock && \
@@ -27,7 +27,7 @@ cd /MARTSIA-KoB-API/sh_files && \
 sh db_and_IPFS.sh; exec bash"
 ```
 
-> **Important:** Leave this console open and idle; do not close it.
+
 
 ## Python Tests
 
