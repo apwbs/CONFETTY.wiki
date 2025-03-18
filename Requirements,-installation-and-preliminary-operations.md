@@ -192,7 +192,7 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
    3. Deploy the smart contracts (Replace `$path` with the absolute path to your CONFETTY folder):
       ```
       docker run -it --name martsia_ethereum_container --network host \
-      -v $path/CONFETTY-main/Confidentiality\ Manager:/MARTSIA-KoB-API \
+      -v $path/Confidentiality\ Manager:/MARTSIA-KoB-API \
       006be17f8d0c \
       bash -c "cd /MARTSIA-KoB-API/sh_files && \
       sh deployment.sh; exec bash"
