@@ -44,7 +44,7 @@ In this Wiki, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
 
 ## 4. IntelliJ IDEA
 
-   **Note:** In this case I used IntelliJ to start the web server, feel free to use whatever you want.
+   **Note:** In this setup, IntelliJ IDEA was used to start the web server, but you are welcome to use any IDE of your choice.
 
    1. Download IntelliJ IDEA:
 
