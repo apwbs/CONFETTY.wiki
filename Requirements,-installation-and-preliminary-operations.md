@@ -38,7 +38,7 @@ In this guide, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
 
 2. Extract the ZIP into a folder.
 
-   **Note:**  This is required to connect your IDE with Tomcat and run the project on the Tomcat web server.
+**Note:**  This is required to connect your IDE with Tomcat and run the project on the Tomcat web server.
 
 ---
 
