@@ -1,5 +1,3 @@
-# CONFETTY Evaluation Tool
-
 This Wiki page contains the steps to test CONFETTY locally. All tests were executed on **Windows 11** using **Ubuntu** in WSL2.
 
 Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/apwbs/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
