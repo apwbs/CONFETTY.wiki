@@ -9,7 +9,7 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 - **Synthesis tests** including parallel split, parallel split & join, exclusive split, and exclusive split & join.
 - A test with three state-of-the-art processes.
 
-## 1. Start IPFS
+## Start IPFS
 
 Open **a Ubuntu WSL2 console** and run the following command.  
 > **Important:** Update the `$path` variable with the absolute path to your CONFETTY folder. Leave this console open and idle; do not close it. 
