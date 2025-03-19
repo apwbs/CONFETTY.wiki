@@ -12,7 +12,7 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 ## 1. Start IPFS
 
 Open **a Ubuntu WSL2 console** and run the following command.  
-> **Important:** Update the `$path` path with the absolute path to your CONFETTY folder. Leave this console open and idle; do not close it. 
+> **Important:** Update the `$path` variable with the absolute path to your CONFETTY folder. Leave this console open and idle; do not close it. 
 
 ```bash
 sudo chmod 666 /var/run/docker.sock && \
