@@ -209,7 +209,7 @@ Once you complete all the steps above, the CONFETTY environment should be set up
 - Apache Tomcat is running the web server at `http://localhost:8081/ChorChain/`.
 - Ganache is simulating the blockchain with predefined accounts and keys.
 - MetaMask is ready for interaction with the system.
-- MARTSIA smart contracts are deployed in Docker via WSL2.
+- CONFETTY smart contracts are deployed in Docker via WSL2.
 
 ## Need Help?
 
